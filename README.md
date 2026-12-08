@@ -18,12 +18,14 @@ Andes Retail Group vende productos de Deportes, Electrónica, Hogar y Ropa en Pe
 
 ## Dashboard
 ### Vista General
-![Vista General](images/overview.png)
+<img width="937" height="534" alt="image" src="https://github.com/user-attachments/assets/79313ce1-fde9-4da0-9c0a-9b5011daa7ff" />
+
 
 Tarjetas KPI, ingresos mensuales 2024 vs. 2025, ingresos por país y por categoría, filtro por año.
 
 ### Vista Detalle
-![Vista Detalle](images/detalle.png)
+<img width="929" height="528" alt="image" src="https://github.com/user-attachments/assets/dd53978f-e8ba-40de-88ef-0e67910a30f0" />
+
 
 Ingresos por estación, categoría × nivel de venta, segmento × región y una tabla por categoría con pedidos, clientes únicos, ingresos y costo.
 
